@@ -1,3 +1,4 @@
+/* House Robber - Dynamic Programming */
 int rob(int *nums, int numsSize)
 {
     int i;
